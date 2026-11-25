@@ -1141,6 +1141,33 @@ footer p {
   border: 2px solid rgba(214, 196, 124, .35);
 }
 
+.event-announcement .event-heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.event-announcement .event-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  align-self: stretch;
+  border-left: 2px solid #254b9b;
+  padding-left: 32px;
+}
+
+.event-announcement .event-detail {
+  border: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.event-announcement .event-detail::before {
+  display: none;
+}
+
 .translation-cards {
   display: flex;
   gap: 30px;
