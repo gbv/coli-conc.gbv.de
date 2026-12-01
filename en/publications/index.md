@@ -177,6 +177,8 @@ a collection of knowledge organization systems encoded in JSKOS
 
 ### 2026
 
+- TS4NFDI-Demo: Cocoda & BARTOC.
+  2026-12-01 <https://doi.org/10.5281/zenodo.24714981>
 - BARTOC: Maßnahmen und Herausforderungen zur Unterstützung von Interoperabilität.
   2026-11-10 <https://doi.org/10.5281/zenodo.24056328>
 - Schnittstellen für Thesauri.
