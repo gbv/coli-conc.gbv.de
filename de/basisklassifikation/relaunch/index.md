@@ -206,6 +206,47 @@ css: ["bk-homepage"]
 
           </div>
 
+          <div class="roadmap-update">
+
+            <h3>Überarbeiteter Zeitplan (Stand: August 2026)</h3>
+
+            <ul class="relaunch-list">
+
+              <li>
+                <strong>November 2026:</strong>
+                Abschluss der Überarbeitung der Fachbereiche
+              </li>
+
+              <li>
+                <strong>15. Januar 2027:</strong>
+                Testimport einzelner Fachbereiche in DANTE
+              </li>
+
+               <li>
+                <strong>Ende Januar 2027:</strong>
+                Abschluss der redaktionellen Überprüfung
+              </li>
+
+              <li>
+                <strong>15. Februar 2027:</strong>
+                Abschluss der Einspielung der vollständig aktualisierten BK in DANTE
+              </li>
+
+              <li>
+                <strong>Mitte März 2027:</strong>
+                Einbindung und Überprüfung in den
+                Testsystemen von K10plus und OBV
+              </li>
+
+              <li>
+                <strong>1.April 2027:</strong>
+                Vollständiger Relaunch der Basisklassifikation (BK 2.0) nach Abschluss der notwendigen Anpassungen in den angebundenen Systemen und Anwendungen (CBS, BARTOC, Cocoda etc.)
+              </li>
+
+            </ul>
+
+          </div>
+
         </section>
 
       </div>
