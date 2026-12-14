@@ -239,8 +239,8 @@ css: ["bk-homepage"]
               </li>
 
               <li>
-                <strong>1.April 2027:</strong>
-                Vollständiger Relaunch der Basisklassifikation (BK 2.0) nach Abschluss der notwendigen Anpassungen in den angebundenen Systemen und Anwendungen (CBS, BARTOC, Cocoda etc.)
+                <strong>1. April 2027:</strong>
+                Vollständiger Relaunch der Basisklassifikation (BK 2.0) nach Abschluss der notwendigen Anpassungen in den angebundenen Systemen und Anwendungen (u. a. CBS, BARTOC, Cocoda)
               </li>
 
             </ul>
